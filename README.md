@@ -1,13 +1,10 @@
-<h1 align="center">👋 Hi, I'm Alhassan (Newton) Osman</h1>
-<h3 align="center">Full-Stack & Mobile Developer | React • React Native (Expo) • Node.js • Firebase • GCP</h3>
+<h1 align="center">Hi, I'm Osman (Newton) Alhassan</h1>
+<h3 align="center">Full-Stack & Mobile Developer | TypeScript • React • React Native (Expo) • Node.js • Firebase • Python • PostgreSQL</h3>
+<p align="center">I build and ship production web and mobile products end to end, from UI to backend and deployment. Open to part-time remote roles.</p>
 
 <p align="center">
-  I build and ship production-ready web and mobile products with clean UX, scalable backends, and real users.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/newtongh/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Alhassan%20Osman-blue?style=for-the-badge&logo=linkedin" />
+  <a href="https://flemton.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-flemton.github.io-222222?style=for-the-badge&logo=githubpages&logoColor=white" />
   </a>
   <a href="mailto:hello@flemton.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail" />
@@ -21,16 +18,16 @@
 
 ## 🚀 About Me
 
+Full-stack developer at Flemton Tech since 2024, building and shipping web and mobile products and client projects.
+
 I'm a **Full-Stack Developer** with 4+ years of experience building and maintaining **production web and mobile applications** using **React, React Native (Expo), Node.js, Firebase, and GCP**.
 
 I enjoy building products end-to-end — from frontend UX to backend systems to deployment and production support.
 
 ### 🔥 Highlights
 - 📱 Built and shipped **mobile apps on the App Store and Google Play**
-- ⚡ Improved backend performance by ~40% and reduced cloud costs by **50%+**
 - 🔐 Built secure auth, real-time features, and scalable serverless APIs
 - 🛠 Fixed production issues and shipped features with minimal downtime
-- 🌍 Supported backend systems handling **10k+ daily requests**
 - 🧩 Comfortable owning both **product-facing UX** and **backend architecture**
 
 ---
@@ -76,6 +73,8 @@ Competitive paintball ranking platform with real users.
 
 ### Backend & Cloud
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase)
 ![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
@@ -100,20 +99,12 @@ Competitive paintball ranking platform with real users.
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=flemton&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
----
-
 ## 📫 Let's Connect
 
-- 💼 LinkedIn: https://www.linkedin.com/in/newtongh/
+- 🌐 Portfolio: https://flemton.github.io
 - 📧 Email: hello@flemton.com
 
-I'm open to **Full-Stack, React, and React Native roles — remote or hybrid**.  
+I'm open to **part-time remote** Full-Stack, React and React Native roles, contract or freelance.  
 If you're building a product and need someone who can ship and scale, let's talk.
 
 <a href="https://github.com/flemton">
